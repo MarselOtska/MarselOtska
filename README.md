@@ -1,6 +1,6 @@
 <img src="./assets/hero.svg" width="100%" alt="Marsel Otska · Senior Full-Stack Engineer" />
 
-I’m **Marsel Otska**, a senior full-stack engineer with **6+ years** in industrial monitoring, healthcare and security. I build interfaces for live data, the services that feed them and the pipelines that ship them.
+I’m **Marsel Otska**, a senior full-stack engineer with **7+ years** in industrial monitoring, healthcare and security. I build interfaces for live data, the services that feed them and the pipelines that ship them.
 
 At Siemens, I brought equipment readings into operators’ dashboards. At TMA, I led a five-person team across a three-country rollout. At Li-T Security, I cut deployments from hours to **under 15 minutes**.
 
