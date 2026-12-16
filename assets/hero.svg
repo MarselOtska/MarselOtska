@@ -1,1 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480"><defs><radialGradient id="pearl" cx="32%" cy="25%"><stop stop-color="#fff"/><stop offset=".5" stop-color="#ded9e9"/><stop offset="1" stop-color="#827a96"/></radialGradient></defs><rect width="1100" height="480" rx="24" fill="#f3f1ed"/><rect x="47" y="36" width="34" height="34" rx="11" fill="#242d35"/><text x="54" y="59" font-family="Arial" font-size="18" fill="#f3f1ed" font-weight="700">m.</text><text x="96" y="58" font-family="Arial" font-size="14" fill="#242d35">marsel otska</text><text x="760" y="58" font-family="monospace" font-size="11" fill="#242d35">PEARL / ORBIT</text><circle cx="895" cy="224" r="105" fill="url(#pearl)"/><ellipse cx="895" cy="224" rx="158" ry="48" transform="rotate(-28 895 224)" fill="none" stroke="#7168aa" stroke-width="2"/><circle cx="1007" cy="165" r="14" fill="#7168aa"><animate attributeName="opacity" values=".4;1;.4" dur="5s" repeatCount="indefinite"/></circle><text x="48" y="168" font-family="Arial" font-size="51" font-weight="700" letter-spacing="-2" fill="#242d35">Thoughtful products.</text><text x="48" y="230" font-family="Arial" font-size="51" font-weight="700" letter-spacing="-2" fill="#242d35">Reliable foundations.</text><text x="51" y="285" font-family="Arial" font-size="18" fill="#242d35" opacity=".7">Full-stack engineering. Cloud platforms. Applied AI.</text><rect x="50" y="324" width="203" height="45" rx="23" fill="#242d35"/><text x="72" y="352" font-family="Arial" font-size="14" fill="#f3f1ed">Available for what's next ↗</text><text x="50" y="437" font-family="monospace" font-size="12" fill="#242d35" opacity=".7">BERLIN, DE  /  GERMAN C1  /  DACH + NETHERLANDS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title">
+<title id="title">Marsel Otska · Senior Full-Stack Engineer</title>
+<defs>
+<linearGradient id="ink" x2="1" y2=".6"><stop stop-color="#faf5ff"/><stop offset=".38" stop-color="#b39aff"/><stop offset=".74" stop-color="#7042ff"/><stop offset="1" stop-color="#efaaff"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#432688"/><stop offset="1" stop-color="#110e1c"/></radialGradient>
+<style>
+@keyframes turn{to{transform:rotate(12deg)}}
+@keyframes lift{from{transform:translateY(12px);opacity:.2}}
+@media (prefers-reduced-motion:no-preference){#coil{animation:turn 5s ease-in-out both;transform-origin:930px 195px}#name{animation:lift .75s ease-out both}}
+</style></defs>
+<rect width="1200" height="390" rx="20" fill="#110e1c"/>
+<ellipse cx="930" cy="195" rx="270" ry="195" fill="url(#light)"/>
+<g id="coil" fill="none" stroke="url(#ink)" stroke-width="2.3">
+<rect x="-61.50" y="-66" width="123.00" height="132" rx="29" transform="translate(1059.00 195.00) rotate(22.00)"/>
+<rect x="-63.04" y="-66" width="126.08" height="132" rx="29" transform="translate(1058.22 204.57) rotate(25.16)"/>
+<rect x="-64.56" y="-66" width="129.12" height="132" rx="29" transform="translate(1055.88 214.03) rotate(28.32)"/>
+<rect x="-66.05" y="-66" width="132.09" height="132" rx="29" transform="translate(1052.01 223.25) rotate(31.47)"/>
+<rect x="-67.47" y="-66" width="134.95" height="132" rx="29" transform="translate(1046.66 232.13) rotate(34.63)"/>
+<rect x="-68.83" y="-66" width="137.66" height="132" rx="29" transform="translate(1039.90 240.56) rotate(37.79)"/>
+<rect x="-70.10" y="-66" width="140.20" height="132" rx="29" transform="translate(1031.80 248.44) rotate(40.95)"/>
+<rect x="-71.26" y="-66" width="142.52" height="132" rx="29" transform="translate(1022.46 255.66) rotate(44.11)"/>
+<rect x="-72.31" y="-66" width="144.61" height="132" rx="29" transform="translate(1012.01 262.16) rotate(47.26)"/>
+<rect x="-73.22" y="-66" width="146.44" height="132" rx="29" transform="translate(1000.56 267.83) rotate(50.42)"/>
+<rect x="-73.99" y="-66" width="147.98" height="132" rx="29" transform="translate(988.25 272.63) rotate(53.58)"/>
+<rect x="-74.61" y="-66" width="149.22" height="132" rx="29" transform="translate(975.23 276.48) rotate(56.74)"/>
+<rect x="-75.07" y="-66" width="150.14" height="132" rx="29" transform="translate(961.67 279.34) rotate(59.89)"/>
+<rect x="-75.37" y="-66" width="150.73" height="132" rx="29" transform="translate(947.72 281.18) rotate(63.05)"/>
+<rect x="-75.49" y="-66" width="150.99" height="132" rx="29" transform="translate(933.55 281.97) rotate(66.21)"/>
+<rect x="-75.45" y="-66" width="150.90" height="132" rx="29" transform="translate(919.35 281.70) rotate(69.37)"/>
+<rect x="-75.24" y="-66" width="150.48" height="132" rx="29" transform="translate(905.27 280.39) rotate(72.53)"/>
+<rect x="-74.86" y="-66" width="149.72" height="132" rx="29" transform="translate(891.49 278.03) rotate(75.68)"/>
+<rect x="-74.32" y="-66" width="148.64" height="132" rx="29" transform="translate(878.18 274.67) rotate(78.84)"/>
+<rect x="-73.62" y="-66" width="147.25" height="132" rx="29" transform="translate(865.50 270.34) rotate(82.00)"/>
+<rect x="-72.78" y="-66" width="145.56" height="132" rx="29" transform="translate(853.60 265.10) rotate(85.16)"/>
+<rect x="-71.80" y="-66" width="143.60" height="132" rx="29" transform="translate(842.63 259.01) rotate(88.32)"/>
+<rect x="-70.69" y="-66" width="141.39" height="132" rx="29" transform="translate(832.72 252.14) rotate(91.47)"/>
+<rect x="-69.48" y="-66" width="138.95" height="132" rx="29" transform="translate(823.99 244.57) rotate(94.63)"/>
+<rect x="-68.16" y="-66" width="136.33" height="132" rx="29" transform="translate(816.55 236.41) rotate(97.79)"/>
+<rect x="-66.77" y="-66" width="133.54" height="132" rx="29" transform="translate(810.48 227.74) rotate(100.95)"/>
+<rect x="-65.31" y="-66" width="130.62" height="132" rx="29" transform="translate(805.87 218.67) rotate(104.11)"/>
+<rect x="-63.80" y="-66" width="127.61" height="132" rx="29" transform="translate(802.76 209.32) rotate(107.26)"/>
+<rect x="-62.27" y="-66" width="124.54" height="132" rx="29" transform="translate(801.20 199.79) rotate(110.42)"/>
+<rect x="-60.73" y="-66" width="121.46" height="132" rx="29" transform="translate(801.20 190.21) rotate(113.58)"/>
+<rect x="-59.20" y="-66" width="118.39" height="132" rx="29" transform="translate(802.76 180.68) rotate(116.74)"/>
+<rect x="-57.69" y="-66" width="115.38" height="132" rx="29" transform="translate(805.87 171.33) rotate(119.89)"/>
+<rect x="-56.23" y="-66" width="112.46" height="132" rx="29" transform="translate(810.48 162.26) rotate(123.05)"/>
+<rect x="-54.84" y="-66" width="109.67" height="132" rx="29" transform="translate(816.55 153.59) rotate(126.21)"/>
+<rect x="-53.52" y="-66" width="107.05" height="132" rx="29" transform="translate(823.99 145.43) rotate(129.37)"/>
+<rect x="-52.31" y="-66" width="104.61" height="132" rx="29" transform="translate(832.72 137.86) rotate(132.53)"/>
+<rect x="-51.20" y="-66" width="102.40" height="132" rx="29" transform="translate(842.63 130.99) rotate(135.68)"/>
+<rect x="-50.22" y="-66" width="100.44" height="132" rx="29" transform="translate(853.60 124.90) rotate(138.84)"/>
+<rect x="-49.38" y="-66" width="98.75" height="132" rx="29" transform="translate(865.50 119.66) rotate(142.00)"/>
+<rect x="-48.68" y="-66" width="97.36" height="132" rx="29" transform="translate(878.18 115.33) rotate(145.16)"/>
+<rect x="-48.14" y="-66" width="96.28" height="132" rx="29" transform="translate(891.49 111.97) rotate(148.32)"/>
+<rect x="-47.76" y="-66" width="95.52" height="132" rx="29" transform="translate(905.27 109.61) rotate(151.47)"/>
+<rect x="-47.55" y="-66" width="95.10" height="132" rx="29" transform="translate(919.35 108.30) rotate(154.63)"/>
+<rect x="-47.51" y="-66" width="95.01" height="132" rx="29" transform="translate(933.55 108.03) rotate(157.79)"/>
+<rect x="-47.63" y="-66" width="95.27" height="132" rx="29" transform="translate(947.72 108.82) rotate(160.95)"/>
+<rect x="-47.93" y="-66" width="95.86" height="132" rx="29" transform="translate(961.67 110.66) rotate(164.11)"/>
+<rect x="-48.39" y="-66" width="96.78" height="132" rx="29" transform="translate(975.23 113.52) rotate(167.26)"/>
+<rect x="-49.01" y="-66" width="98.02" height="132" rx="29" transform="translate(988.25 117.37) rotate(170.42)"/>
+<rect x="-49.78" y="-66" width="99.56" height="132" rx="29" transform="translate(1000.56 122.17) rotate(173.58)"/>
+<rect x="-50.69" y="-66" width="101.39" height="132" rx="29" transform="translate(1012.01 127.84) rotate(176.74)"/>
+<rect x="-51.74" y="-66" width="103.48" height="132" rx="29" transform="translate(1022.46 134.34) rotate(179.89)"/>
+<rect x="-52.90" y="-66" width="105.80" height="132" rx="29" transform="translate(1031.80 141.56) rotate(183.05)"/>
+<rect x="-54.17" y="-66" width="108.34" height="132" rx="29" transform="translate(1039.90 149.44) rotate(186.21)"/>
+<rect x="-55.53" y="-66" width="111.05" height="132" rx="29" transform="translate(1046.66 157.87) rotate(189.37)"/>
+<rect x="-56.95" y="-66" width="113.91" height="132" rx="29" transform="translate(1052.01 166.75) rotate(192.53)"/>
+<rect x="-58.44" y="-66" width="116.88" height="132" rx="29" transform="translate(1055.88 175.97) rotate(195.68)"/>
+<rect x="-59.96" y="-66" width="119.92" height="132" rx="29" transform="translate(1058.22 185.43) rotate(198.84)"/>
+<rect x="-61.50" y="-66" width="123.00" height="132" rx="29" transform="translate(1059.00 195.00) rotate(202.00)"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<g fill="#c6afff" font-family="monospace" font-size="18" letter-spacing="3"><circle cx="69" cy="77" r="6"/><text x="89" y="83">GERMANY / GREECE</text></g>
+<text id="name" x="56" y="212" fill="#faf8ff" font-weight="700" font-size="103" letter-spacing="-6">Marsel Otska</text>
+<text x="63" y="273" font-size="37" fill="#cebeff" letter-spacing="-1">Senior Full-Stack Engineer</text>
+<path d="M65 329H635" stroke="#514761"/>
+</g></svg>

@@ -1,82 +1,51 @@
-<div align="center">
+<img src="./assets/hero.svg" width="100%" alt="Marsel Otska · Senior Full-Stack Engineer" />
 
-<a href="mailto:marselotska@gmail.com"><img src="./assets/hero.svg" width="100%" alt="Marsel Otska — Thoughtful products. Reliable foundations." /></a>
+I build real-time software, from the services that stream equipment readings to the dashboards Siemens operators use. In **6+ years** of engineering, I’ve also led a five-person healthcare team and cut release times from hours to under 15 minutes.
 
-<a href="https://git.io/typing-svg">
-  <img alt="Senior Full-Stack Engineer working with React, .NET and AWS" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=7168AA&center=true&vCenter=true&width=650&lines=Senior+Full-Stack+Engineer;React+%2B+TypeScript+%7C+Node.js+%26+.NET;AWS+%7C+Kubernetes+%7C+CI%2FCD;German+C1+%7C+English+C1" />
-</a>
+**Available immediately** for remote or hybrid roles in Germany, Austria, Switzerland, the Netherlands, Sweden and Greece.
 
-</div>
+[Email me](mailto:marselotska@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marselotska/) · German and English (C1) · Greek (native)
 
-<br/>
+## Open source
 
-## 💫 About Me
+My current projects explore how developers can inspect, review and control what AI agents do.
 
-**React · TypeScript · Node.js · NestJS · C# / .NET · AWS**
+### [Melopita](https://github.com/MarselOtska/melopita-ai) · Rust and TypeScript
 
-I build software for teams that need to act on live data. At Siemens, that meant getting equipment readings onto an operator’s dashboard. In healthcare, it meant connecting a clinical assistant’s streaming interface to the services behind it. I have 6+ years of software engineering experience across industrial, healthcare and security products.
+Which prompt changed that file? Replay Claude Code and Codex edits in VS Code, grouped by the prompt that triggered them. A local Rust CLI powers the extension.
 
-**Available immediately** for senior full-stack, backend, frontend and cloud engineering roles. Open to remote or hybrid opportunities in Germany, Austria, Switzerland, the Netherlands, Sweden and Greece.  
-**Languages:** German (C1), English (C1), Greek (native).  
-[Email me](mailto:marselotska@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marselotska/)
+[See the replay workflow ↗](https://marselotska.github.io/melopita-ai/)
 
-## 💼 Selected Engineering Work
+### [Cerberus](https://github.com/MarselOtska/cerberus) · Go
 
-- **Siemens · Industrial monitoring.** Connected equipment data from MQTT and OPC UA to React dashboards through WebSockets. Built backend integrations in .NET Core, FastAPI and Go, and deployed application services on AWS.
-- **TMA Telemedical Application · Healthcare software.** Led a five-person team delivering a healthcare platform across three EU countries. Built the clinical assistant’s streaming UI and its OpenAI and LangChain integration. Used Kafka and RabbitMQ for asynchronous backend workflows.
-- **Li-T Security · Deployment automation.** Automated releases with GitHub Actions and Jenkins, cutting deployment cycles from hours to under 15 minutes. Deployed NestJS and .NET services on Kubernetes and used Kafka for audit logging.
+A security gate for pull requests in repositories where coding agents contribute. Run checks on proposed changes before they reach the default branch.
 
-## 🌐 Connect With Me
+[Explore the checks ↗](https://cerberus-liart.vercel.app/)
 
-<p align="left">
-<a href="https://www.linkedin.com/in/marselotska/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-7168AA?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://medium.com/@marselotska" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
-<a href="https://codepen.io/marselotska" target="_blank"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" /></a>
-</p>
+### [Hypernous](https://github.com/MarselOtska/hypernous) · Python and macOS
 
-<br/>
+Control your Mac by voice or text. Ask for step-by-step guidance, preview an action or let the assistant click. Choose a local model through Ollama or connect OpenAI or OpenRouter.
 
-## 🧰 Tech Stack
+[Explore Hypernous ↗](https://marselotska.github.io/hypernous/)
 
-**Backend**
+## Engineering experience
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,nestjs,express&theme=light&perline=8" />
+**Siemens · Industrial monitoring**<br>
+I connected MQTT and OPC UA equipment feeds to React dashboards over WebSockets. I built the integrations in .NET Core, FastAPI and Go and deployed services on AWS.
 
-**Frontend & Mobile**
+**TMA Telemedical Application · Healthcare**<br>
+I led a five-person team delivering a platform across three EU countries. I built the clinical assistant’s streaming interface and connected it to OpenAI through LangChain. Kafka and RabbitMQ handled asynchronous work.
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,html,css,tailwind&theme=light&perline=8" />
+**Li-T Security · Release engineering**<br>
+I cut deployment cycles from hours to **under 15 minutes** by automating releases with GitHub Actions and Jenkins. I deployed NestJS and .NET services on Kubernetes and used Kafka for audit logging.
 
-**Cloud & DevOps**
+## Tools I work with
 
-<img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,githubactions,grafana,git,github&theme=light&perline=8" />
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, TypeScript, WebSockets |
+| Backend | Node.js, NestJS, Express, C# / .NET, Go, Python, FastAPI |
+| Cloud and delivery | AWS, Azure, Kubernetes, GitHub Actions, Jenkins |
+| Messaging and industrial data | Kafka, RabbitMQ, MQTT, OPC UA |
 
-**Data & Messaging**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis&theme=light&perline=8" />
-<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" height="48" />
-<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" height="48" />
-
-**AI**
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="48" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="48" />
-
-**Design & Tools**
-
-<img src="https://skillicons.dev/icons?i=figma,ps,ai,xd,vscode,postman&theme=light&perline=8" />
-
-<br/>
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://streak-stats.demolab.com/?user=marselotska&hide_border=true&background=F3F1ED&ring=7168AA&fire=7168AA&currStreakNum=242D35&sideNums=242D35&currStreakLabel=7168AA&sideLabels=242D35&dates=687168&stroke=DDD8E7" />
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/github/followers/marselotska?label=Followers&style=for-the-badge&logo=github&color=181717&logoColor=white" alt="GitHub followers" />
-</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=marselotska&label=Profile%20Views&color=7168AA&style=for-the-badge" />
-</p>
+Hiring for a senior full-stack, frontend, backend or cloud role? [Tell me about the team and the problem you’re solving.](mailto:marselotska@gmail.com)
