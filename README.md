@@ -1,28 +1,28 @@
 <img src="./assets/hero.svg" width="100%" alt="Marsel Otska · Senior Full-Stack Engineer" />
 
-I build real-time software, from the services that stream equipment readings to the dashboards Siemens operators use. In **6+ years** of engineering, I’ve also led a five-person healthcare team and cut release times from hours to under 15 minutes.
+I build real-time software. At Siemens, I connected equipment feeds to the dashboards operators use to monitor them. In **6+ years** of engineering, I’ve also led a five-person healthcare team and cut release times from hours to under 15 minutes.
 
 **Available immediately** for remote or hybrid roles in Germany, Austria, Switzerland, the Netherlands, Sweden and Greece.
 
 [Email me](mailto:marselotska@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marselotska/) · German and English (C1) · Greek (native)
 
-## Open source
+## Selected open source
 
-My current projects explore how developers can inspect, review and control what AI agents do.
+Three tools for working with AI agents. Review edits locally, check pull requests and choose when an assistant can control your Mac.
 
-### [Melopita](https://github.com/MarselOtska/melopita-ai) · Rust and TypeScript
+<a href="https://github.com/MarselOtska/melopita-ai"><img src="./assets/melopita.svg" width="100%" alt="Melopita · Rust and TypeScript" /></a>
 
 Which prompt changed that file? Replay Claude Code and Codex edits in VS Code, grouped by the prompt that triggered them. A local Rust CLI powers the extension.
 
 [See the replay workflow ↗](https://marselotska.github.io/melopita-ai/)
 
-### [Cerberus](https://github.com/MarselOtska/cerberus) · Go
+<a href="https://github.com/MarselOtska/cerberus"><img src="./assets/cerberus.svg" width="100%" alt="Cerberus · Go" /></a>
 
 A security gate for pull requests in repositories where coding agents contribute. Run checks on proposed changes before they reach the default branch.
 
 [Explore the checks ↗](https://cerberus-liart.vercel.app/)
 
-### [Hypernous](https://github.com/MarselOtska/hypernous) · Python and macOS
+<a href="https://github.com/MarselOtska/hypernous"><img src="./assets/hypernous.svg" width="100%" alt="Hypernous · Python and macOS" /></a>
 
 Control your Mac by voice or text. Ask for step-by-step guidance, preview an action or let the assistant click. Choose a local model through Ollama or connect OpenAI or OpenRouter.
 
