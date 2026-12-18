@@ -1,48 +1,132 @@
-<img src="./assets/hero.svg" width="100%" alt="Marsel Otska · Senior Full-Stack Engineer" />
+<div align="center">
 
-I’m **Marsel Otska**, a senior full-stack engineer with **7+ years** in industrial monitoring, healthcare and security. I build real-time applications with React, TypeScript, .NET and Node.js, and work with AWS and Azure.
+<img src="./assets/hero.svg" width="100%" alt="Marsel Otska — Senior Full-Stack Engineer" />
 
-**Available immediately** for remote or hybrid roles in Germany, Austria, Switzerland, the Netherlands, Sweden and Greece.
+# I build systems that move fast<br>and keep humans in control.
 
-[Email me](mailto:marselotska@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marselotska/) · German and English (C1) · Greek (native)
+**Real-time systems · Cloud infrastructure · AI developer tools**
 
-[Experience](#career) · [Open source](#projects) · [Technical skills](#skills)
+[Email](mailto:marselotska@gmail.com) &nbsp; / &nbsp;
+[LinkedIn](https://www.linkedin.com/in/marselotska/) &nbsp; / &nbsp;
+[Selected work](#selected-open-source) &nbsp; / &nbsp;
+[Experience](#engineering-experience) &nbsp; / &nbsp;
+[Stack](#engineering-toolkit)
 
-<a id="career"></a>
+</div>
 
-## Engineering experience
+---
 
-**Siemens · Industrial monitoring**<br>
-I connected MQTT and OPC UA equipment feeds to React dashboards over WebSockets. I built the integrations in .NET Core, FastAPI and Go and deployed services on AWS.
+## Hello, I'm Marsel.
 
-**TMA Telemedical Application · Healthcare**<br>
-I led a **five-person team** delivering a platform across **three EU countries**. I built the clinical assistant’s streaming interface and connected it to OpenAI through LangChain. Kafka and RabbitMQ handled asynchronous work.
+I'm a **Senior Full-Stack Engineer with 7+ years of experience**
+building software for industrial monitoring, healthcare and security.
 
-**Li-T Security · Release engineering**<br>
-I cut deployment cycles from hours to **under 15 minutes** by automating releases with GitHub Actions and Jenkins. I deployed NestJS and .NET services on Kubernetes and used Kafka for audit logging.
+I've connected industrial equipment to real-time dashboards at Siemens,
+led a five-person engineering team delivering healthcare software across
+three European countries, and reduced deployment cycles from hours to
+under 15 minutes.
 
-<a id="projects"></a>
+Today, I'm especially interested in a question that will shape the
+next generation of software.
+
+> **When AI can take action, how do we make sure humans stay in control?**
+
+I'm exploring that question through three open-source projects,
+built with Rust, Go, Python and TypeScript.
+
+**Available immediately** for remote or hybrid opportunities.
+
+🇩🇪 Germany · 🇦🇹 Austria · 🇨🇭 Switzerland · 🇳🇱 Netherlands · 🇸🇪 Sweden · 🇬🇷 Greece
+
+German C1 · English C1 · Greek Native
+
+[Let's build something together →](mailto:marselotska@gmail.com)
+
+---
 
 ## Selected open source
 
-I build tools that let developers see what an AI agent changed and decide what it can do next.
+Three projects. One engineering philosophy.
 
-<a href="https://github.com/MarselOtska/melopita-ai"><img src="./assets/melopita.svg" width="100%" alt="Melopita · Rust and TypeScript" /></a>
+**See what happened. Protect what matters. Stay in control.**
 
-**Melopita** answers “Which prompt changed this file?” It groups Claude Code and Codex edits by prompt for replay in VS Code. A Rust CLI collects edits through agent hooks and sends them over a local TCP connection to the TypeScript extension.
+<br>
 
-[![Melopita project page showing a code change grouped by prompt](./assets/melopita-preview.webp)](https://marselotska.github.io/melopita-ai/)
+<a href="https://github.com/MarselOtska/melopita-ai">
+  <img src="./assets/melopita.svg" width="100%" alt="Melopita — AI coding history and replay" />
+</a>
 
-[Explore Melopita](https://marselotska.github.io/melopita-ai/) · [Source and setup](https://github.com/MarselOtska/melopita-ai#quick-start)
+### 01 / Melopita
 
-<a href="https://github.com/MarselOtska/cerberus"><img src="./assets/cerberus.svg" width="100%" alt="Cerberus · Go" /></a>
+#### Which prompt changed this file?
 
-**Cerberus** checks pull requests for risky changes to coding agent instructions. For example, it flags a change to `AGENTS.md` that tells an agent to bypass review.
+You're reviewing a codebase after a long AI coding session.
 
-In the December 6, 2026 benchmark, the rules and scanners detected all **21 agent configuration cases**. At the default threshold, 11 triggered a block.
+Dozens of files have changed. Something broke.
+
+Which instruction caused it?
+
+**Melopita makes AI-assisted development traceable.**
+
+It groups Claude Code and Codex edits by prompt and lets developers
+replay those changes directly inside VS Code.
+
+[![Melopita — Replay AI-generated changes by prompt](./assets/melopita-preview.webp)](https://marselotska.github.io/melopita-ai/)
+
+**Under the hood**
+
+- Rust CLI for collecting file changes through agent hooks.
+- Local TCP communication between the CLI and editor.
+- TypeScript-powered VS Code extension.
+- Prompt-level grouping and change replay.
+
+`Rust` `TypeScript` `TCP` `VS Code` `Claude Code` `Codex`
+
+[Explore the experience →](https://marselotska.github.io/melopita-ai/) ·
+[Source code →](https://github.com/MarselOtska/melopita-ai) ·
+[Quick start →](https://github.com/MarselOtska/melopita-ai#quick-start)
+
+<br>
+
+---
+
+<br>
+
+<a href="https://github.com/MarselOtska/cerberus">
+  <img src="./assets/cerberus.svg" width="100%" alt="Cerberus — Security checks for AI-assisted development" />
+</a>
+
+### 02 / Cerberus
+
+#### Who reviews the instructions your AI follows?
+
+A pull request changes a single line in `AGENTS.md`.
+
+The new instruction tells a coding agent to bypass human review.
+
+Would your existing code review process catch it?
+
+**Cerberus checks pull requests for risky changes to coding
+agent instructions and other security-sensitive files.**
+
+It brings agent configuration into the code review process.
+
+**Under the hood**
+
+- Go-based security tooling.
+- Agent instruction analysis.
+- Pull request inspection.
+- Workflow and dependency checks.
+- Configurable blocking thresholds.
+
+`Go` `GitHub` `Security` `Static Analysis` `Developer Tools`
 
 <details>
-<summary>Benchmark results and limitations</summary>
+<summary><strong>Inspect the benchmark results and limitations</strong></summary>
+
+<br>
+
+Benchmark conducted on December 6, 2026.
 
 | Test suite | Cases | Detected | Blocked |
 | --- | ---: | ---: | ---: |
@@ -51,42 +135,204 @@ In the December 6, 2026 benchmark, the rules and scanners detected all **21 agen
 | Secrets | 10 | 9 | 9 |
 | Dependencies | 5 | 5 | 0 |
 | Injection | 42 | 42 | 36 |
+| **Total** | **93** | **92** | **66** |
 
-The same run flagged 11 of 15 benign cases and blocked four. It used a local database with one advisory and no model. These results describe the test suite only.
+The same run flagged 11 of 15 benign cases and blocked four.
 
-[Inspect the original run and methodology](https://github.com/MarselOtska/cerberus/blob/fba9c65fdc7cf97d3e3451bc3fe85045963a50e0/bench/RESULTS.md)
+The benchmark used a local database with one advisory and no model.
+These results describe this specific test suite only.
+
+Reducing false positives remains an important engineering challenge.
+
+[Original benchmark and methodology →](https://github.com/MarselOtska/cerberus/blob/fba9c65fdc7cf97d3e3451bc3fe85045963a50e0/bench/RESULTS.md)
 
 </details>
 
-[Explore Cerberus](https://cerberus-liart.vercel.app/) · [Source and setup](https://github.com/MarselOtska/cerberus#quick-start)
+<br>
 
-<a href="https://github.com/MarselOtska/hypernous"><img src="./assets/hypernous.svg" width="100%" alt="Hypernous · Python and macOS" /></a>
+[Explore Cerberus →](https://cerberus-liart.vercel.app/) ·
+[Source code →](https://github.com/MarselOtska/cerberus) ·
+[Quick start →](https://github.com/MarselOtska/cerberus#quick-start)
 
-**Hypernous** lets you control your Mac by voice or text. Guide mode highlights the next control. Dry-run mode previews a plan without clicking. Drive mode takes over the mouse and keyboard when enabled. Choose a local model through Ollama or connect OpenAI or OpenRouter.
+<br>
 
-[![Hypernous controls alongside the action history for a Finder search](./assets/hypernous-preview.webp)](https://marselotska.github.io/hypernous/)
+---
 
-[Explore Hypernous](https://marselotska.github.io/hypernous/) · [Source and control modes](https://github.com/MarselOtska/hypernous#how-the-native-app-works)
+<br>
 
-<a id="skills"></a>
+<a href="https://github.com/MarselOtska/hypernous">
+  <img src="./assets/hypernous.svg" width="100%" alt="Hypernous — Human-controlled AI for macOS" />
+</a>
+
+### 03 / Hypernous · Υπέρνους
+
+#### The most important button in an AI agent is Stop.
+
+"Find the invoice" gives an assistant permission to search.
+
+It doesn't give it permission to reply to a client.
+
+That distinction shaped how I approached Hypernous,
+an open-source AI assistant for macOS.
+
+[![Hypernous — Action controls and execution history](./assets/hypernous-preview.webp)](https://marselotska.github.io/hypernous/)
+
+**Three levels of control**
+
+| Mode | What happens |
+| --- | --- |
+| Guide | AI highlights the next control. You make the click. |
+| Dry run | Review the proposed actions before execution. |
+| Drive | Allow the assistant to operate the mouse and keyboard. |
+
+Choose a local model through Ollama or connect OpenAI or OpenRouter.
+
+**Under the hood**
+
+- Python and native macOS integration.
+- Voice and text interaction.
+- Action planning and execution.
+- Human-in-the-loop controls.
+- Local and hosted model support.
+
+`Python` `macOS` `Ollama` `OpenAI` `OpenRouter` `AI Agents`
+
+[Try the experience →](https://marselotska.github.io/hypernous/) ·
+[Source code →](https://github.com/MarselOtska/hypernous) ·
+[Control modes →](https://github.com/MarselOtska/hypernous#how-the-native-app-works)
+
+---
+
+## Engineering experience
+
+### Siemens
+
+**Industrial monitoring · Real-time systems · Cloud**
+
+From industrial equipment to the browser.
+
+I connected MQTT and OPC UA equipment feeds to React dashboards
+over WebSockets, enabling real-time visualization of industrial data.
+
+I built integrations in .NET Core, FastAPI and Go and deployed
+services on AWS.
+
+`React` `TypeScript` `.NET` `Go` `FastAPI` `AWS` `MQTT` `OPC UA` `WebSockets`
+
+---
+
+### TMA Telemedical Application
+
+**Healthcare · Technical leadership · Applied AI**
+
+Healthcare software delivered across **three European countries**.
+
+I led a **five-person engineering team** and built the streaming
+interface for a clinical assistant connected to OpenAI through LangChain.
+
+Kafka and RabbitMQ handled asynchronous workloads.
+
+`React` `TypeScript` `OpenAI` `LangChain` `Kafka` `RabbitMQ`
+
+---
+
+### Li-T Security
+
+**Security · Cloud infrastructure · Release engineering**
+
+From deployment cycles measured in hours to **under 15 minutes**.
+
+I automated releases with GitHub Actions and Jenkins, deployed
+NestJS and .NET services on Kubernetes, and used Kafka for audit logging.
+
+`NestJS` `.NET` `Kubernetes` `Kafka` `GitHub Actions` `Jenkins`
+
+---
 
 ## Engineering toolkit
 
-<img src="./assets/skills.svg" width="100%" alt="React, TypeScript, Node.js, .NET, Go, Rust, Kubernetes and Git" />
+<img src="./assets/skills.svg" width="100%" alt="Marsel Otska — Engineering toolkit" />
 
-| Area | Technologies and practices |
+| Discipline | Technologies |
 | --- | --- |
-| Frontend | React, Next.js, TypeScript, JavaScript, Redux, HTML, CSS, Tailwind CSS |
-| Backend | C# and .NET Core, Node.js, Express, NestJS, Go, Python, FastAPI |
-| Cloud and delivery | AWS, Azure, Google Cloud, Docker, Kubernetes, GitHub Actions, Jenkins, Grafana |
-| Data and messaging | PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ |
-| Real-time systems | WebSockets, MQTT, OPC UA, streaming interfaces |
-| Security engineering | Pull request checks, agent instruction review, audit logging |
-| AI and developer tools | OpenAI, LangChain, Ollama, Rust CLI development, VS Code extensions |
-| Design and collaboration | Figma, Photoshop, Illustrator, Adobe XD, Postman, Git, GitHub |
+| **Frontend** | React, Next.js, TypeScript, JavaScript, Redux, Tailwind CSS, HTML, CSS |
+| **Backend** | C#, .NET Core, Node.js, NestJS, Express, Go, Python, FastAPI |
+| **Cloud** | AWS, Azure, Google Cloud |
+| **Infrastructure** | Docker, Kubernetes, GitHub Actions, Jenkins |
+| **Databases** | PostgreSQL, MySQL, MongoDB, Redis |
+| **Messaging** | Kafka, RabbitMQ, MQTT |
+| **Real-time** | WebSockets, OPC UA, streaming interfaces |
+| **AI engineering** | OpenAI, LangChain, Ollama, AI agent integrations |
+| **Developer tooling** | Rust CLI development, VS Code extensions, Git, GitHub |
+| **Security** | Agent instruction review, pull request checks, audit logging |
+| **Observability** | Grafana |
+| **Design** | Figma, Photoshop, Illustrator, Adobe XD |
 
-## Work with me
+---
 
-I’m interested in senior full-stack, frontend, backend and cloud engineering roles. [Email me about your team](mailto:marselotska@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/marselotska/).
+## How I approach engineering
 
-[Design notes and official logo sources](./DESIGN.md)
+**01 — Understand the problem before choosing the stack.**
+
+The most interesting technology isn't always the right technology.
+
+**02 — Design for failure.**
+
+Networks disconnect. Messages arrive twice. Deployments fail.
+Good systems account for those conditions.
+
+**03 — Make complex systems understandable.**
+
+A well-designed interface can turn thousands of events into one
+clear decision.
+
+**04 — Keep humans in control.**
+
+As software becomes more autonomous, visibility and control become
+essential engineering responsibilities.
+
+**05 — Ship and improve.**
+
+Working software, honest benchmarks and real feedback drive my decisions.
+
+---
+
+## Let's work together.
+
+I'm interested in engineering teams working on:
+
+- Distributed systems and cloud infrastructure.
+- High-performance backend services.
+- Real-time applications and industrial software.
+- AI agents and developer productivity.
+- Exceptional frontend experiences.
+- Platforms where reliability and security matter.
+
+I'm open to **Senior Full-Stack, Backend, Frontend, Cloud and
+Applied AI Engineering** opportunities.
+
+**Available immediately · Remote or hybrid**
+
+<br>
+
+<div align="center">
+
+### Have an interesting engineering problem?
+
+**I'd love to hear about it.**
+
+[Email me](mailto:marselotska@gmail.com) &nbsp; / &nbsp;
+[LinkedIn](https://www.linkedin.com/in/marselotska/) &nbsp; / &nbsp;
+[GitHub](https://github.com/MarselOtska)
+
+<br>
+
+<sub>Marsel Otska · Software Engineering · Greece → Europe</sub>
+
+<sub>Built with curiosity. Engineered with responsibility.</sub>
+
+<br>
+
+[Design notes and asset credits](./DESIGN.md)
+
+</div>
