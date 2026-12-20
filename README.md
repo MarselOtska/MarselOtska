@@ -329,6 +329,12 @@ Applied AI Engineering** opportunities.
 
 <sub>Marsel Otska · Software Engineering · Greece → Europe</sub>
 
+<img src="./assets/green-calendar-all.png" alt="Calendar art with every day of 2024, 2025 and 2026 in bright green" width="100%">
+
+<sub>Calendar art · 2024–2026</sub>
+
+<br><br>
+
 <sub>Built with curiosity. Engineered with responsibility.</sub>
 
 <br>
