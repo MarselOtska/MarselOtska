@@ -1,18 +1,43 @@
-# Profile design and asset credits
+# Design notes
 
-The profile uses ink `#191914` on ivory `#F7F3E7`. Vermilion `#FF4924` identifies project icons and motion accents. Display lettering uses [Anton](https://fonts.google.com/specimen/Anton) outlines. Metadata uses Courier New with a monospace fallback. GitHub controls body typography and link colors.
+## Idea
 
-The eight marks below come from their respective projects. They identify technologies used by Marsel and remain the property of their owners. Each original file is embedded in the skills SVG. Motion applies to the enclosing group. The three project pictograms are original illustrations.
+A name standing in a real place. Limestone, sea and an olive branch, with the type set inside the scene instead of on top of it: the arch passes in front of the letters, the branch in front of the arch. Below it the work is shown large and explained in a sentence.
 
-- [React](https://react.dev/apple-touch-icon.png)
-- [TypeScript](https://www.typescriptlang.org/icons/icon-512x512.png)
-- [Node.js](https://nodejs.org/static/logos/jsIconGreen.svg)
-- [.NET](https://raw.githubusercontent.com/dotnet/brand/main/logo/dotnet-logo.svg)
-- [Go](https://go.dev/images/go-logo-blue.svg)
-- [Rust](https://raw.githubusercontent.com/rust-lang/rust-artwork/master/logo/rust-logo.svg)
-- [Kubernetes](https://raw.githubusercontent.com/kubernetes/kubernetes/master/logo/logo.svg)
-- [Git](https://git-scm.com/images/logos/downloads/Git-Icon-1788C.svg)
+## Type
 
-## Maintenance
+| Role | Face | Setting |
+| --- | --- | --- |
+| Name | Bodoni Moda, display cut (opsz 96, 400) | 350 on a 1920 frame, tracking -0.055em, leading 0.86 |
+| Section titles | Bodoni Moda (opsz 40, 420) | 46px high, tracking -0.03em |
+| Caption in the hero | Instrument Sans 500 | 38 on a 1920 frame |
+| Text | GitHub's own font | Not overridden |
 
-Keep every technology and project name available in text or image alternatives. Use full-width artwork with a viewBox and preserve the ivory background in both GitHub themes. Keep the first frame legible, end animations within five seconds, and disable motion when reduced motion is requested. Check image loading and links at 375 and 900 pixels after edits.
+The smaller optical size gives the section titles thicker hairlines, so they survive at 46px. All type in images is outlined because GitHub does not load web fonts.
+
+## Colour
+
+| Name | Value | Use |
+| --- | --- | --- |
+| Ink | `#1B2329` | Name and titles on light |
+| Paper | `#F1ECE1` | Titles on dark |
+| Stone | `#ECE5D8` to `#D9CFBB` | iPhone plate |
+| Olive | `#4F5B33` | One tile, picked from the branch |
+
+## Layout
+
+Full-width plates set the pace and pairs sit between them. Image corners are square. The hero and both plates have separate portrait versions below 600px, so phones get a new composition and not a shrunken one.
+
+## Motion
+
+One moment: the name slides 56 units into place behind the arch while the branch settles. It ends within five seconds, never loops, and the name is readable from the first frame. With `prefers-reduced-motion` nothing moves.
+
+## Rules
+
+- Private projects appear without names, links or client details, in text and in pixels.
+- No badges, logo grids, statistics cards or emoji.
+- Every claim about a project can be checked in its repository.
+
+## Credits
+
+Arch, sea and olive branch are original Blender Cycles renders. iPhone screens are rendered from the apps' SwiftUI source, with product names replaced. Project images are captures of the live pages. Bodoni Moda and Instrument Sans are licensed under the SIL Open Font License.
