@@ -2,7 +2,11 @@
 
 ## Idea
 
-A name standing in a real place. Limestone, sea and an olive branch, with the type set inside the scene instead of on top of it: the arch passes in front of the letters, the branch in front of the arch. Below it the work is shown large and explained in a sentence.
+A name standing in a real place. Limestone, sea and an olive branch, with the type set inside the scene instead of on top of it: the arch passes in front of the letters, the branch in front of the arch. One line in the scene makes the promise: I build software you would miss.
+
+## Story
+
+The first screen has to win the reader in ten seconds: the name, the promise, a question, and one way to reply. After that each project opens with the moment someone needs it, and the technology comes second. The page ends by handing the story to the reader.
 
 ## Type
 
@@ -10,7 +14,7 @@ A name standing in a real place. Limestone, sea and an olive branch, with the ty
 | --- | --- | --- |
 | Name | Bodoni Moda, display cut (opsz 96, 400) | 350 on a 1920 frame, tracking -0.055em, leading 0.86 |
 | Section titles | Bodoni Moda (opsz 40, 420) | 46px high, tracking -0.03em |
-| Caption in the hero | Instrument Sans 500 | 38 on a 1920 frame |
+| Promise in the hero | Bodoni Moda (opsz 18, 440) | 60 on a 1920 frame, always on clear sky |
 | Text | GitHub's own font | Not overridden |
 
 The smaller optical size gives the section titles thicker hairlines, so they survive at 46px. All type in images is outlined because GitHub does not load web fonts.
@@ -40,4 +44,4 @@ One moment: the name slides 56 units into place behind the arch while the branch
 
 ## Credits
 
-Arch, sea and olive branch are original Blender Cycles renders. iPhone screens are rendered from the apps' SwiftUI source, with product names replaced. Project images are captures of the live pages. Bodoni Moda and Instrument Sans are licensed under the SIL Open Font License.
+Arch, sea and olive branch are original Blender Cycles renders. iPhone screens are rendered from the apps' SwiftUI source, with product names replaced. Project images are captures of the live pages. Bodoni Moda is licensed under the SIL Open Font License.
